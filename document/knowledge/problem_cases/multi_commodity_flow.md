@@ -151,7 +151,7 @@ $S$ から出る荷物は必ず境目の枝を通り、台数は整数なので�
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [最小費用流](min_cost_flow.md)
 - [定式化の選び方](../formulation_selection.md)
 - [opt100「多品種流問題」](https://scmopt.github.io/opt100/11mcmcf.html)（四つの問題の定義、定式化、NP困難性）

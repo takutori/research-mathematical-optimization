@@ -105,7 +105,7 @@ $t_{ij}\ge0$ は枝 $(i,j)$ で増える量で、$x_{ij}=0$ なら0になるも�
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [渡り配線の案件](../../../work/2026-12-27_04_capacitated_arborescence_wiring/problem_statement.md)
 - [opt100「容量制約付き有向最小木問題」](https://scmopt.github.io/opt100/06capmst.html)（需要1の定式化）
 - [Wikipedia "Capacitated minimum spanning tree"](https://en.wikipedia.org/wiki/Capacitated_minimum_spanning_tree)（Esau–Williams 法。検索結果で確認）

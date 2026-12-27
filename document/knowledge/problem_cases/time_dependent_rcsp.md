@@ -164,6 +164,6 @@ $b_e=8$、$d_e=2$、$a_e=5$ の定期便に乗る。
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [久保幹雄『Pythonによる実務で役立つ最適化問題100+』第1巻 第2章](https://www.asakura.co.jp/detail.php?book_code=12273)
 - [opt100「最短路問題」](https://scmopt.github.io/opt100/03sp.html)（資源拡張関数）

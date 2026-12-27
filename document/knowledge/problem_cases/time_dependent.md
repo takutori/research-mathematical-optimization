@@ -119,7 +119,7 @@ $$
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [久保幹雄『Pythonによる実務で役立つ最適化問題100+』第1巻 第2章](https://www.asakura.co.jp/detail.php?book_code=12273)
 - [opt100「最短路問題」](https://scmopt.github.io/opt100/03sp.html)
 - [Timetable Information and Shortest Paths](https://publikationen.bibliothek.kit.edu/1000002042/2792#page=29)

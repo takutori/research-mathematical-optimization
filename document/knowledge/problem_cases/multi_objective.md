@@ -152,7 +152,7 @@ A と C の値の和は常に11なので、小さい方は5.5以下になる。B
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [opt100「最短路の列挙」](https://scmopt.github.io/opt100/04k-shortest-paths.html)（多目的最適化の定義、重み付き和、有効フロンティア）
 - [Gurobi 公式「Multiple Objectives」](https://docs.gurobi.com/projects/optimizer/en/current/features/multiobjective.html)（重み付き和と優先順位）
 - [Martins (1984) "On a multicriteria shortest path problem"](https://doi.org/10.1016/0377-2217(84)90077-8)（多目的最短路のラベル法。書誌だけを確認し、本文は未読）

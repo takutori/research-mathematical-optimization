@@ -89,6 +89,6 @@ $$
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [Irnich & Desaulniers (2005) "Shortest Path Problems with Resource Constraints"](https://link.springer.com/doi/10.1007/0-387-25486-2_2)（資源制約付き最短路と列生成の総説。書誌だけを確認し、本文は未読）
 - [Gurobi 公式「Infeasibility Analysis」](https://docs.gurobi.com/projects/optimizer/en/current/features/infeasibility.html)（IIS と緩和）

@@ -137,7 +137,7 @@ $$
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [エアコンの案件](../../../work/2026-12-27_05_min_cost_flow_aircon/problem_statement.md)
 - [opt100「最小費用流問題」](https://scmopt.github.io/opt100/09mcf.html)（定義、輸送問題、下限の変換）
 - [IE631 講義資料](https://dabeenl.github.io/IE631_lecture12_note.pdf)（完全単模性。検索結果で確認し、本文は未読）

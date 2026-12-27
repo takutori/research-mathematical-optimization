@@ -69,7 +69,7 @@ $M=3$ は、「1本の枝に流せるのは3単位まで」という条件が付
 
 ## 参考資料
 
-- [問題ケース表](problem_cases.md)
+- [問題ケース表](problem_cases_vol1_graph.md)
 - [用語集](optimization_terminology.md)（緩和問題、上界・下界、ギャップ、Big-M）
 - [橋の補修計画の評価](../../work/2026-12-27_03_multi_resource_rcsp_bridge/evaluation.md)（同じ式でも、上限の厳しさで線形緩和との差が変わる例）
 - [opt100「最小木問題」](https://scmopt.github.io/opt100/05mst.html)（定式化の強弱）

@@ -26,7 +26,7 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 
 | 題材 | 状況 | 補足 |
 | --- | --- | --- |
-| [最短路問題](https://scmopt.github.io/opt100/03sp.html) | 学習済み | 知識は [問題ケース早見表](../knowledge/problem_cases.md)、案件は `work/2026-12-27_01`〜`03` |
+| [最短路問題](https://scmopt.github.io/opt100/03sp.html) | 学習済み | 知識は [問題ケース早見表](../knowledge/problem_cases_vol1_graph.md)、案件は `work/2026-12-27_01`〜`03` |
 | [最短路の列挙](https://scmopt.github.io/opt100/04k-shortest-paths.html) | 学習済み | 案件は作らず、[多目的最適化](../knowledge/problem_cases/multi_objective.md) を知識にまとめた。第k最短路は networkx の `shortest_simple_paths`、全パスの列挙は Graphillion（未導入。[Python 環境](../python-environment.md)）を使う |
 | [最小木問題](https://scmopt.github.io/opt100/05mst.html) | 学習済み | 案件は作らず、[最小木](../knowledge/problem_cases/minimum_spanning_tree.md) と [定式化の選び方](../knowledge/formulation_selection.md) を知識にまとめた |
 | [容量制約付き有向最小木問題](https://scmopt.github.io/opt100/06capmst.html) | 学習済み | 知識は [容量制約付き有向最小木](../knowledge/problem_cases/capacitated_arborescence.md)、案件は `work/2026-12-27_04` |

@@ -125,7 +125,7 @@ $$
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [opt100「最小木問題」](https://scmopt.github.io/opt100/05mst.html)（定義、四つの定式化、k分割、有向最小木）
 - [Magnanti & Wolsey "Optimal Trees"（MIT ワーキングペーパー OR 290-94）](https://dspace.mit.edu/bitstream/1721.1/5122/1/OR-290-94.pdf)（木の定式化の総説。書誌だけを確認し、本文は未読）
 - [Uchoa ほか、容量制約付き最小木の論文](https://www.math.uwaterloo.ca/~rfukasaw/uchoa08.pdf)（NP困難であること。検索結果で確認し、本文は未読）

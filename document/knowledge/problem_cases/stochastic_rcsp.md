@@ -114,6 +114,6 @@ $$
 
 ## 参考資料
 
-- [問題ケース表](../problem_cases.md)
+- [問題ケース表](../problem_cases_vol1_graph.md)
 - [Nie & Wu (2009) "Shortest path problem considering on-time arrival probability"](https://econpapers.repec.org/RePEc:eee:transb:v:43:y:2009:i:6:p:597-613)（確率優越と経路のラベル法）
 - [輸送手配の解法の検討](../../../work/2026-12-27_02_stochastic_rcsp_export/solution_method.md)（支配の証明）

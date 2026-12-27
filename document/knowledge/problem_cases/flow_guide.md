@@ -113,7 +113,7 @@ $u_{ij}$ は決まった枠、$q$ は1便に積める量で、どちらも入力
 
 ## 参考資料
 
-- [問題ケース早見表](../problem_cases.md)
+- [問題ケース早見表](../problem_cases_vol1_graph.md)
 - [最小費用流](min_cost_flow.md)（最大流との違い、川の例）
 - [多品種流・ネットワーク設計](multi_commodity_flow.md)（4種類の図、定式化、実装の結果）
 - opt100 の [最小費用流問題](https://scmopt.github.io/opt100/09mcf.html)、[最大流問題](https://scmopt.github.io/opt100/10maxflow.html)、[多品種流問題](https://scmopt.github.io/opt100/11mcmcf.html)
