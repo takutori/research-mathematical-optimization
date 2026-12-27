@@ -9,9 +9,14 @@
   - 例：`2026-12-27_00_base_shortest_path`、`2026-12-27_01_rcsp_plate_order`。
   - `problem_statement.md`: 問題設定、業務要件、入力データの説明、出典。演習の問題文にはこのファイル名を使う。
   - `src/`: 実装コード。
+  - `test/`: 自動テスト。
   - `output/`: 最適化結果のグラフなどの出力物。
   - `notebook/`: 学習・実験用のノートブック。
 - 覚えておきたいことや、他の問題でも使える知識は `document/knowledge/` にまとめる。
+
+## コード規約
+
+実装・テストの作成や変更時は [コード規約](document/coding_standards.md) を読む。
 
 ## 共通スキル
 

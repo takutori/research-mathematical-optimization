@@ -15,6 +15,13 @@ STEPS = [
 
 
 def quotes():
+    """演習用の作業・輸送見積を順に生成する。
+
+    Yields
+    ------
+    tuple
+        開始・終了状態、作業名、円、時間、担当分数、運行間隔。
+    """
     previous = ["S"]
     for k, (code, task, price, hours, minutes) in enumerate(STEPS):
         ready = []
@@ -47,6 +54,6 @@ def quotes():
 if __name__ == "__main__":
     with (ROOT / "quotes.csv").open("w", encoding="utf-8", newline="") as out:
         writer = csv.writer(out, lineterminator="\n")
-        writer.writerow("id from_state to_state operation cost_yen elapsed_h qa_min interval_h".split())
+        writer.writerow(["id", "from_state", "to_state", "operation", "cost_yen", "elapsed_h", "qa_min", "interval_h"])
         for i, row in enumerate(quotes(), 1):
             writer.writerow([f"R{i:03}", *row])
