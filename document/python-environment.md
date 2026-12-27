@@ -29,6 +29,9 @@ uv add --upgrade --group dev jupyterlab ipykernel ipywidgets nbformat pytest ruf
 
 ## 互換性と追加セットアップ
 
+- Graphillion 2.1 はこの Windows / Python 3.15 環境でソースビルドになり、Microsoft Visual C++ 不足で失敗した。全ライブラリを入れる場合は [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) で「C++ によるデスクトップ開発」（MSVC と Windows SDK）を導入し、ターミナルを開き直して上の `uv add` を再実行する。ランタイムの再頒布可能パッケージだけではコンパイラは入らない。コンパイラ導入後の Graphillion / Python 3.15 のビルド成功は未検証。
+- Graphillion を後回しにする場合は、上の一括コマンドから `graphillion` だけを除いて実行する。グラフの列挙など Graphillion を使う題材は、導入するまで実行できない。
+
 - Streamlit は `>=1.69.0` を指定する。制約なしの解決で旧版 0.32.0 と Tornado 5.1.1 が選ばれ、ビルドに失敗するケースがあった。古い版への後退を防ぎ、依存条件が衝突する場合は解決エラーとして確認する。この下限を付けた全依存の解決は未検証。SSL のエラー文だけを理由に Python の SSL 設定を変更しない。
 
 - 古い uv は古い Python 配布一覧を持つ。実際に uv 0.10.7 で `3.15` を指定した環境は `3.15.0a6` となり、`packaging` が `builtins.sentinel` を参照してビルドに失敗した。uv を更新し、安定版 `3.15.3` を明示して仮想環境を再作成する。上の確認でアルファ版でないことと `sentinel: True` を確認してから `uv add` を実行する。uv をパッケージ管理ツールで導入した場合は、そのツールで uv を更新する。
