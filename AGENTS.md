@@ -10,10 +10,11 @@
   - `problem_statement.md`: 問題設定、業務要件、入力データの説明、出典。演習の問題文にはこのファイル名を使う。
   - `formulation.md`: 数式化、業務要件との対応、具体例による検算。
   - `solution_method.md`: 解法候補の比較、採用理由、正しさと適用範囲。
+  - `evaluation.md`: 計算時間・結果・インフィージブルの検証条件、結果、適用限界。
   - `src/`: 実装コード。
   - `test/`: 自動テスト。
   - `img/`: 問題設定や業務の説明に使う画像。
-  - `output/`: 解の明細や最適案の図など、求解結果に関する出力物のみ。
+  - `output/`: 解の明細、最適案の図、検証結果の表とグラフなど、求解と検証の出力物のみ。
   - `notebook/`: 学習・実験用のノートブック。全セルを順に実行し、出力付きで保存する。
 - 覚えておきたいことや、他の問題でも使える知識は `document/knowledge/` にまとめる。
 
@@ -29,6 +30,7 @@
 | [optimization-formulation](document/skills/optimization-formulation.md) | 業務要件の数式化と検算 | `$optimization-formulation` | `/optimization-formulation` |
 | [optimization-method](document/skills/optimization-method.md) | 解法とライブラリの比較、正しさの説明 | `$optimization-method` | `/optimization-method` |
 | [optimization-implementation](document/skills/optimization-implementation.md) | 求解、テスト、可視化、ノートブックの実行 | `$optimization-implementation` | `/optimization-implementation` |
+| [optimization-evaluation](document/skills/optimization-evaluation.md) | 条件を変えた検証。計算時間、結果、インフィージブルの評価 | `$optimization-evaluation` | `/optimization-evaluation` |
 
 - 具体的な指示は `document/skills/<スキル名>.md` に集約する。該当するスキルを使うときは共通手順を読む。
 - Codex の `.agents/skills/<スキル名>/SKILL.md` と Claude Code の `.claude/skills/<スキル名>/SKILL.md` には、名前、使う場面、共通手順への導線を置く。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "数理最適化の評価"
+  short_description: "条件を変えて計算時間、結果、インフィージブルを検証し、グラフにするときに使う。"
+  default_prompt: "$optimization-evaluation を使って現在の案件の検証を進めてください。"
