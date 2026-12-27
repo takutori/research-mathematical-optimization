@@ -1,0 +1,13 @@
+{
+  "cabinet_x_m": 18,
+  "cabinet_y_m": 8,
+  "cabinet_ports": 6,
+  "max_current_a": 16,
+  "max_drop_v": 3.0,
+  "ohm_per_km": 7.98,
+  "cable_kyen_per_m": 2,
+  "connect_kyen": 6,
+  "aisle_y_m": 10,
+  "aisle_extra_m": 6,
+  "aisle_extra_kyen": 30
+}
