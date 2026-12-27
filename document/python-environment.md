@@ -12,7 +12,7 @@ uv self update
 uv python install 3.15.3
 uv venv --python 3.15.3 --clear
 .\.venv\Scripts\python.exe -c "import sys, builtins; print(sys.version); print('sentinel:', hasattr(builtins, 'sentinel'))"
-uv add --upgrade gurobipy highspy mypulp pulp networkx matplotlib plotly numpy pandas requests seaborn streamlit scikit-learn statsmodels pydot graphillion cspy ortools cvxpy riskfolio-lib yfinance numba grblogtools pyscipopt heapdict scipy intvalpy lkh
+uv add --upgrade gurobipy highspy mypulp pulp networkx matplotlib plotly numpy pandas requests seaborn "streamlit>=1.69.0" scikit-learn statsmodels pydot graphillion cspy ortools cvxpy riskfolio-lib yfinance numba grblogtools pyscipopt heapdict scipy intvalpy lkh
 ```
 
 主に Gurobi の Python API `gurobipy` を使う。無料のオープンソースソルバーとして HiGHS の Python API `highspy` も導入する。両者の API は異なるため、コードはそのまま置き換えられない。
@@ -28,6 +28,8 @@ uv add --upgrade --group dev jupyterlab ipykernel ipywidgets nbformat pytest ruf
 `uv add` が更新する `pyproject.toml` と `uv.lock` は Git 管理する。別の環境での再現は、ユーザーが `uv sync --locked` を実行する。
 
 ## 互換性と追加セットアップ
+
+- Streamlit は `>=1.69.0` を指定する。制約なしの解決で旧版 0.32.0 と Tornado 5.1.1 が選ばれ、ビルドに失敗するケースがあった。古い版への後退を防ぎ、依存条件が衝突する場合は解決エラーとして確認する。この下限を付けた全依存の解決は未検証。SSL のエラー文だけを理由に Python の SSL 設定を変更しない。
 
 - 古い uv は古い Python 配布一覧を持つ。実際に uv 0.10.7 で `3.15` を指定した環境は `3.15.0a6` となり、`packaging` が `builtins.sentinel` を参照してビルドに失敗した。uv を更新し、安定版 `3.15.3` を明示して仮想環境を再作成する。上の確認でアルファ版でないことと `sentinel: True` を確認してから `uv add` を実行する。uv をパッケージ管理ツールで導入した場合は、そのツールで uv を更新する。
 - `--frozen` はこの Python とビルド環境の不整合を解決しないため、回避策として使わない。
