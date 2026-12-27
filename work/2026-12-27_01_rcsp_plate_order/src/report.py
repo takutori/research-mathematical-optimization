@@ -3,9 +3,9 @@
 import csv
 
 if __package__:
-    from .rcsp import CURRENT, ROOT, read_quotes, schedule, solve
+    from .solver import CURRENT, ROOT, read_quotes, schedule, solve
 else:
-    from rcsp import CURRENT, ROOT, read_quotes, schedule, solve
+    from solver import CURRENT, ROOT, read_quotes, schedule, solve
 
 
 def clock(hours):

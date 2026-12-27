@@ -2,8 +2,8 @@
 
 import plotly.graph_objects as go
 
-from .rcsp import ROOT, read_quotes, schedule
 from .report import clock
+from .solver import ROOT, read_quotes, schedule
 
 
 def plot_plan(ids, deadline_h=64, qa_limit=240):

@@ -3,7 +3,7 @@
 from itertools import product
 
 import pytest
-from src.rcsp import CURRENT, ROOT, Plan, Quote, read_quotes, schedule, solve
+from src.solver import CURRENT, ROOT, Plan, Quote, read_quotes, schedule, solve
 
 
 def test_small_enumeration():
