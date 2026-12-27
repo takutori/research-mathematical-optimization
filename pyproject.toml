@@ -3,7 +3,7 @@ name = "research-mathematical-optimization"
 version = "0.1.0"
 description = "Python による数理最適化の学習"
 readme = "README.md"
-requires-python = ">=3.15.3"
+requires-python = ">=3.14,<3.15"
 dependencies = []
 
 [tool.uv]

@@ -1,5 +1,18 @@
 # Python 環境
 
+## 現在の推奨：Python 3.14
+
+Windows / Python 3.15 では OSQP 1.1.3 のソースビルドが発生し、コンパイラ不足で停止したため、互換性を優先して Python 3.14 系の最新安定版に変更する。以下を使用する。下に残した 3.15 の手順は過去の経緯であり、現在は使用しない。
+
+```powershell
+uv python install 3.14
+uv venv --python 3.14 --clear
+uv add --upgrade gurobipy highspy mypulp pulp networkx matplotlib plotly numpy pandas requests seaborn "streamlit>=1.69.0" scikit-learn statsmodels pydot cspy ortools cvxpy yfinance numba grblogtools pyscipopt heapdict scipy lkh
+uv add --upgrade --group dev jupyterlab ipykernel ipywidgets nbformat pytest ruff
+```
+
+Graphillion・IntvalPy・Riskfolio-Lib は現時点では後回し。全体のインストール成功は未検証。ライブラリは最新の互換版を優先する。
+
 Python とライブラリは安定版の最新版を優先する。現在の Python 指定は 3.15。ライブラリのインストールはユーザーが行う。全依存の解決・実行互換性はまだ未確認。
 
 ## 初回セットアップ（PowerShell）
