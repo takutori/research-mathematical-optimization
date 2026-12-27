@@ -34,3 +34,6 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [最小費用流問題](https://scmopt.github.io/opt100/09mcf.html) | 学習済み | 知識は [最小費用流](../knowledge/problem_cases/min_cost_flow.md)、案件は `work/2026-12-27_05` |
 | [最大流問題](https://scmopt.github.io/opt100/10maxflow.html) | 実装は飛ばす | 最小費用流との違いを [最小費用流](../knowledge/problem_cases/min_cost_flow.md) にまとめた |
 | [多品種流問題](https://scmopt.github.io/opt100/11mcmcf.html) | 学習済み | 知識は [多品種流・ネットワーク設計](../knowledge/problem_cases/multi_commodity_flow.md)、案件は `work/2026-12-27_06`〜`09` |
+| [グラフ分割問題](https://scmopt.github.io/opt100/17gpp.html) | 実装は飛ばす | 知識は [グラフ彩色と、最大クリーク・グラフ分割](../knowledge/problem_cases/graph_coloring.md) |
+| [最大クリーク問題](https://scmopt.github.io/opt100/18clique.html) | 実装は飛ばす | 同上。彩色の下限として使った |
+| [グラフ彩色問題](https://scmopt.github.io/opt100/19gcp.html) | 学習済み | 知識は同上、案件は `work/2026-12-27_10` |

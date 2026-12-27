@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" fill="#222" font-family="Yu Gothic, Meiryo, Hiragino Sans, sans-serif">
+<title>グラフ彩色・最大クリーク・グラフ分割の比較</title>
+<rect width="900" height="300" fill="white"/>
+<g text-anchor="middle">
+<text x="150" y="30" font-size="16" font-weight="bold">グラフ彩色</text>
+<text x="150" y="52" font-size="12" fill="#444">線の両端を違う色に。色は少なく</text>
+<text x="450" y="30" font-size="16" font-weight="bold">最大クリーク</text>
+<text x="450" y="52" font-size="12" fill="#444">互いに全部つながる、最大の集まり</text>
+<text x="750" y="30" font-size="16" font-weight="bold">グラフ分割</text>
+<text x="750" y="52" font-size="12" fill="#444">同じ数に分け、またぐ線を少なく</text>
+</g>
+<path d="M300 20V280M600 20V280" stroke="#DDD"/>
+<path d="M150 95L226 150L197 240L103 240L74 150Z" fill="none" stroke="#8A8A8A" stroke-width="1.8"/>
+<g stroke="white" stroke-width="2">
+<circle cx="150" cy="95" r="19" fill="#A8CDF5"/><circle cx="197" cy="240" r="19" fill="#A8CDF5"/>
+<circle cx="226" cy="150" r="19" fill="#F6C6B0"/><circle cx="103" cy="240" r="19" fill="#F6C6B0"/>
+<circle cx="74" cy="150" r="19" fill="#A9DFC8"/>
+</g>
+<g font-size="13" text-anchor="middle"><text x="150" y="100">1</text><text x="197" y="245">1</text><text x="226" y="155">2</text><text x="103" y="245">2</text><text x="74" y="155">3</text>
+<text x="150" y="284" fill="#444">3色要る</text></g>
+<path d="M345 165L405 110M495 220L555 165M495 110L555 165" stroke="#8A8A8A" stroke-width="1.8"/>
+<path d="M405 110H495V220H405ZM405 110L495 220M495 110L405 220" fill="none" stroke="#16805E" stroke-width="2.6"/>
+<g fill="#D5D5D5"><circle cx="345" cy="165" r="16"/><circle cx="555" cy="165" r="16"/></g>
+<g fill="#7CC9A8"><circle cx="405" cy="110" r="16"/><circle cx="495" cy="110" r="16"/><circle cx="405" cy="220" r="16"/><circle cx="495" cy="220" r="16"/></g>
+<text x="450" y="284" font-size="13" text-anchor="middle" fill="#444">緑の4点が答え</text>
+<path d="M650 110H705V220H650ZM650 110L705 220M795 110H850V220H795ZM795 220L850 110" fill="none" stroke="#8A8A8A" stroke-width="1.8"/>
+<path d="M705 110H795M705 220H795" stroke="#C2571A" stroke-width="2.2" stroke-dasharray="6 4"/>
+<g fill="#A8CDF5"><circle cx="650" cy="110" r="16"/><circle cx="705" cy="110" r="16"/><circle cx="650" cy="220" r="16"/><circle cx="705" cy="220" r="16"/></g>
+<g fill="#F3DC8F"><rect x="780" y="95" width="30" height="30" rx="4"/><rect x="835" y="95" width="30" height="30" rx="4"/><rect x="780" y="205" width="30" height="30" rx="4"/><rect x="835" y="205" width="30" height="30" rx="4"/></g>
+<text x="750" y="284" font-size="13" text-anchor="middle" fill="#444">またぐ線は2本</text>
+</svg>
