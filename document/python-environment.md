@@ -8,8 +8,10 @@ Python とライブラリは安定版の最新版を優先する。現在の Pyt
 
 ```powershell
 $env:UV_CACHE_DIR = Join-Path (Get-Location) '.cache/uv'
-uv python install 3.15
-uv venv --python 3.15 --clear
+uv self update
+uv python install 3.15.3
+uv venv --python 3.15.3 --clear
+.\.venv\Scripts\python.exe -c "import sys, builtins; print(sys.version); print('sentinel:', hasattr(builtins, 'sentinel'))"
 uv add --upgrade gurobipy highspy mypulp pulp networkx matplotlib plotly numpy pandas requests seaborn streamlit scikit-learn statsmodels pydot graphillion cspy ortools cvxpy riskfolio-lib yfinance numba grblogtools pyscipopt heapdict scipy intvalpy lkh
 ```
 
@@ -26,6 +28,9 @@ uv add --upgrade --group dev jupyterlab ipykernel ipywidgets nbformat pytest ruf
 `uv add` が更新する `pyproject.toml` と `uv.lock` は Git 管理する。別の環境での再現は、ユーザーが `uv sync --locked` を実行する。
 
 ## 互換性と追加セットアップ
+
+- 古い uv は古い Python 配布一覧を持つ。実際に uv 0.10.7 で `3.15` を指定した環境は `3.15.0a6` となり、`packaging` が `builtins.sentinel` を参照してビルドに失敗した。uv を更新し、安定版 `3.15.3` を明示して仮想環境を再作成する。上の確認でアルファ版でないことと `sentinel: True` を確認してから `uv add` を実行する。uv をパッケージ管理ツールで導入した場合は、そのツールで uv を更新する。
+- `--frozen` はこの Python とビルド環境の不整合を解決しないため、回避策として使わない。
 
 - サイトの環境例は Python 3.8–3.9 世代。最新版の NetworkX 等では API の変更に合わせてサンプルの修正が必要な場合がある。
 - Python 3.15 で全パッケージの依存解決や Windows 用バイナリが揃うことは未検証。解決・ビルドが失敗した場合はエラーに挙がったパッケージを確認し、必要なら Python 3.14 に下げる。その場合は `.python-version` と `requires-python` も合わせて変更する。
