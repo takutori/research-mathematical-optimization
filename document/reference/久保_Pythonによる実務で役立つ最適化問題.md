@@ -31,4 +31,4 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [最小木問題](https://scmopt.github.io/opt100/05mst.html) | 学習済み | 案件は作らず、[最小木](../knowledge/problem_cases/minimum_spanning_tree.md) と [定式化の選び方](../knowledge/formulation_selection.md) を知識にまとめた |
 | [容量制約付き有向最小木問題](https://scmopt.github.io/opt100/06capmst.html) | 学習済み | 知識は [容量制約付き有向最小木](../knowledge/problem_cases/capacitated_arborescence.md)、案件は `work/2026-12-27_04` |
 | [Steiner木問題](https://scmopt.github.io/opt100/08steiner.html) | 飛ばす | 一部の点だけをつなぐ最小木。必要になったら戻る |
-| [最小費用流問題](https://scmopt.github.io/opt100/09mcf.html) | 学習中 | 案件として実装する |
+| [最小費用流問題](https://scmopt.github.io/opt100/09mcf.html) | 学習済み | 知識は [最小費用流](../knowledge/problem_cases/min_cost_flow.md)、案件は `work/2026-12-27_05` |

@@ -1,0 +1,4 @@
+﻿warehouse,own_lots,own_kyen,outside_lots,outside_kyen,initial_lots,arriving_lots,safety_lots,final_lots
+関東倉庫,60,12,40,30,25,0,10,15
+関西倉庫,45,12,30,30,20,0,8,12
+九州倉庫,20,12,10,30,8,8,4,5
