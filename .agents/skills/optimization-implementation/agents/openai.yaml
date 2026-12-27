@@ -1,0 +1,4 @@
+interface:
+  display_name: "数理最適化の実装"
+  short_description: "合意した数式と解法を求解コード、テスト、実行済みノートブックにするときに使う。"
+  default_prompt: "$optimization-implementation を使って現在の案件の実装を進めてください。"

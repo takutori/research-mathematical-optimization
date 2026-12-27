@@ -8,6 +8,8 @@
 - 学習対象ごとのプロジェクトは `work/YYYY-MM-DD_NN_<プロジェクト名>/` に置く。日付は作成日の現地日付、NN は日ごとに `00` から始まる2桁の連番とする。同日の既存番号を確認して最大値の次を使う。後日再開するときは元の名前を維持する。
   - 例：`2026-12-27_00_base_shortest_path`、`2026-12-27_01_rcsp_plate_order`。
   - `problem_statement.md`: 問題設定、業務要件、入力データの説明、出典。演習の問題文にはこのファイル名を使う。
+  - `formulation.md`: 数式化、業務要件との対応、具体例による検算。
+  - `solution_method.md`: 解法候補の比較、採用理由、正しさと適用範囲。
   - `src/`: 実装コード。
   - `test/`: 自動テスト。
   - `img/`: 問題設定や業務の説明に使う画像。
@@ -23,7 +25,10 @@
 
 | スキル名・共通手順 | 使う場面 | Codex | Claude Code |
 | --- | --- | --- | --- |
-| [optimization-case-study](document/skills/optimization-case-study.md) | 実在企業・自治体を参考に演習を作り、問題理解・数式化・実装・実験を段階的に進める。途中からの再開にも使う。 | `$optimization-case-study` | `/optimization-case-study` |
+| [optimization-case-study](document/skills/optimization-case-study.md) | 問題設定 → 数式化 → 解法検討 → 実装 → 実験の全体進行と再開 | `$optimization-case-study` | `/optimization-case-study` |
+| [optimization-formulation](document/skills/optimization-formulation.md) | 業務要件の数式化と検算 | `$optimization-formulation` | `/optimization-formulation` |
+| [optimization-method](document/skills/optimization-method.md) | 解法とライブラリの比較、正しさの説明 | `$optimization-method` | `/optimization-method` |
+| [optimization-implementation](document/skills/optimization-implementation.md) | 求解、テスト、可視化、ノートブックの実行 | `$optimization-implementation` | `/optimization-implementation` |
 
 - 具体的な指示は `document/skills/<スキル名>.md` に集約する。該当するスキルを使うときは共通手順を読む。
 - Codex の `.agents/skills/<スキル名>/SKILL.md` と Claude Code の `.claude/skills/<スキル名>/SKILL.md` には、名前、使う場面、共通手順への導線を置く。

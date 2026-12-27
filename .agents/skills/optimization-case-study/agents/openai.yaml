@@ -1,4 +1,4 @@
 interface:
   display_name: "実務で学ぶ数理最適化"
-  short_description: "実在企業の業務から演習案件を設計し、数式化・実装・実験まで段階的に学ぶ"
+  short_description: "実在企業の業務から演習案件を設計し、数式化・解法検討・実装・実験まで段階的に学ぶ"
   default_prompt: "$optimization-case-study で実務に即した最適化案件を一緒に進めてください。"

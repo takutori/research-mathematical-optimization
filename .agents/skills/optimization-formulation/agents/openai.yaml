@@ -1,0 +1,4 @@
+interface:
+  display_name: "数理最適化の数式化"
+  short_description: "顧客の要望を目的関数・変数・制約に落とすときや、既存の定式化を点検するときに使う。"
+  default_prompt: "$optimization-formulation を使って現在の案件の数式化を進めてください。"

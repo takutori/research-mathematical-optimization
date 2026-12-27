@@ -1,0 +1,4 @@
+interface:
+  display_name: "数理最適化の解法の検討"
+  short_description: "定式化から候補アルゴリズムやソルバーを比較し、選択理由と正しさを説明するときに使う。"
+  default_prompt: "$optimization-method を使って現在の案件の解法の検討を進めてください。"
