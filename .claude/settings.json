@@ -30,6 +30,18 @@
       "Bash(grep *)",
       "Bash(echo *)",
       "Bash(stat *)",
+      "Bash(sort *)",
+      "Bash(uniq *)",
+      "Bash(cut *)",
+      "Bash(tr *)",
+      "Bash(diff *)",
+      "Bash(du *)",
+      "Bash(file *)",
+      "Bash(which *)",
+      "Bash(date *)",
+      "Bash(basename *)",
+      "Bash(dirname *)",
+      "Bash(realpath *)",
       "Bash(uv run --no-sync --no-managed-python *)"
     ],
     "ask": [
