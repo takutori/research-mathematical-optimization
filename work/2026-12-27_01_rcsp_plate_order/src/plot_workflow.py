@@ -106,7 +106,7 @@ def save(fig, name):
     name : str
         出力ファイル名。
     """
-    fig.savefig(ROOT / "output" / name, dpi=145, bbox_inches="tight")
+    fig.savefig(ROOT / "img" / name, dpi=145, bbox_inches="tight")
     plt.close(fig)
 
 

@@ -47,7 +47,7 @@ def plot_routes(rows):
                 bbox={"boxstyle": "circle,pad=0.45", "fc": NAVY, "ec": "none"})
         ax.text(x, y + (0.46 if state == "A" else -0.46), labels[state],
                 ha="center", va="center", color=NAVY, fontsize=12)
-    fig.savefig(ROOT / "output/routes.png", dpi=150, bbox_inches="tight")
+    fig.savefig(ROOT / "img/routes.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
 
 
@@ -78,7 +78,7 @@ def plot_times(rows):
         ax.set_title(f"{label}    {total} / {limit} {unit}", loc="left", color=NAVY)
         ax.set(xlim=(0, limit), ylim=(-0.6, 0.6))
         ax.axis("off")
-    fig.savefig(ROOT / "output/current.png", dpi=150)
+    fig.savefig(ROOT / "img/current.png", dpi=150)
     plt.close(fig)
 
 
