@@ -1,3 +1,5 @@
+prefix_rule(pattern = ["git", "add"], decision = "allow")
+prefix_rule(pattern = ["git", "commit"], decision = "allow")
 prefix_rule(pattern = ["git", "push"], decision = "allow")
 prefix_rule(pattern = ["gh"], decision = "allow")
 prefix_rule(pattern = ["pip", "install"], decision = "forbidden", justification = "Library installation is prohibited; use the existing environment.")
