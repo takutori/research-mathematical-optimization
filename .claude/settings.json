@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(python *)",
+      "Bash(py *)",
+      "Bash(pytest *)",
+      "Bash(ruff *)",
+      "Bash(rg *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git ls-files *)",
+      "WebSearch",
+      "WebFetch",
+      "Bash(git push *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git switch *)",
+      "Bash(gh *)",
+      "Bash(cd *)",
+      "Bash(pwd)",
+      "Bash(ls *)",
+      "Bash(uv run --no-sync --no-managed-python *)"
+    ],
+    "ask": [
+      "Bash(git reset *)",
+      "Bash(git clean *)",
+      "Bash(git rebase *)"
+    ],
+    "deny": [
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Bash(python -m pip install *)",
+      "Bash(py -m pip install *)",
+      "Bash(uv pip install *)",
+      "Bash(uv sync *)",
+      "Bash(uv add *)",
+      "Bash(uv tool install *)",
+      "Bash(uv tool run *)",
+      "Bash(uvx *)",
+      "Bash(npm install *)",
+      "Bash(npm ci *)",
+      "Bash(pnpm install *)",
+      "Bash(yarn add *)",
+      "Bash(conda install *)",
+      "Bash(poetry install *)"
+    ]
+  },
+  "env": {
+    "UV_CACHE_DIR": ".cache/uv"
+  }
+}
