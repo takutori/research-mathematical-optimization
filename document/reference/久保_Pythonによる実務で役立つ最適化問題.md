@@ -19,3 +19,13 @@
 - [opt100：Python言語による実務で使える100+の最適化問題](https://scmopt.github.io/opt100/)
 
 最短路、最小木、フロー、割当、施設配置、在庫、巡回セールスマンなどの解説を参照できる。書籍と併せて学習に使う。
+
+## 学習する範囲
+
+opt100 の目次の順。書籍の章番号とは一致しないことがある。
+
+| 題材 | 状況 | 補足 |
+| --- | --- | --- |
+| [最短路問題](https://scmopt.github.io/opt100/03sp.html) | 学習済み | 知識は [問題ケース早見表](../knowledge/problem_cases.md)、案件は `work/2026-12-27_01`〜`03` |
+| [最短路の列挙](https://scmopt.github.io/opt100/04k-shortest-paths.html) | 次に学ぶ | 第k最短路は networkx の `shortest_simple_paths`、全パスの列挙は Graphillion を使う。Graphillion は未導入（[Python 環境](../python-environment.md)） |
+| [最小木問題](https://scmopt.github.io/opt100/05mst.html) | 未着手 | |
