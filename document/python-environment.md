@@ -1,27 +1,38 @@
 # Python 環境
 
-Python 3.13 と uv を使用する。ライブラリのインストールはユーザーが行う。
+Python とライブラリは安定版の最新版を優先する。現在の Python 指定は 3.15。ライブラリのインストールはユーザーが行う。全依存の解決・実行互換性はまだ未確認。
 
 ## 初回セットアップ（PowerShell）
 
-リポジトリのルートで実行する。`.venv` が作成済みなら仮想環境作成は不要。
+リポジトリのルートで実行する。既存の `.venv` は Python 3.13 で作成したため、3.15 に切り替える際は Jupyter 等を終了し、以下で作り直す。必要な Python の取得もユーザーが行う。
 
 ```powershell
 $env:UV_CACHE_DIR = Join-Path (Get-Location) '.cache/uv'
-uv venv --python 3.13 --no-python-downloads
-uv add gurobipy highspy
+uv python install 3.15
+uv venv --python 3.15 --clear
+uv add --upgrade gurobipy highspy mypulp pulp networkx matplotlib plotly numpy pandas requests seaborn streamlit scikit-learn statsmodels pydot graphillion cspy ortools cvxpy riskfolio-lib yfinance numba grblogtools pyscipopt heapdict scipy intvalpy lkh
 ```
 
 主に Gurobi の Python API `gurobipy` を使う。無料のオープンソースソルバーとして HiGHS の Python API `highspy` も導入する。両者の API は異なるため、コードはそのまま置き換えられない。
 
-必要になったら追加する学習用パッケージ：
+上のコマンドは opt100 の「動作環境」に掲載されたライブラリ一式に、無料ソルバー HiGHS と PuLP の直接指定を加えたもの。掲載された古いバージョン制約は引き継がず、`--upgrade` で依存条件を満たす最新の安定版を優先する。依存全体の制約により、すべてが個別の最新版になるとは限らない。
+
+開発・ノートブック用は別の1コマンドで導入する：
 
 ```powershell
-uv add numpy pandas matplotlib networkx
-uv add --group dev jupyterlab ipykernel pytest ruff
+uv add --upgrade --group dev jupyterlab ipykernel ipywidgets nbformat pytest ruff
 ```
 
 `uv add` が更新する `pyproject.toml` と `uv.lock` は Git 管理する。別の環境での再現は、ユーザーが `uv sync --locked` を実行する。
+
+## 互換性と追加セットアップ
+
+- サイトの環境例は Python 3.8–3.9 世代。最新版の NetworkX 等では API の変更に合わせてサンプルの修正が必要な場合がある。
+- Python 3.15 で全パッケージの依存解決や Windows 用バイナリが揃うことは未検証。解決・ビルドが失敗した場合はエラーに挙がったパッケージを確認し、必要なら Python 3.14 に下げる。その場合は `.python-version` と `requires-python` も合わせて変更する。
+- `pydot` の描画には別途 Graphviz 本体、`lkh` の実行には LKH 本体が必要。Python パッケージの導入だけでは揃わない。
+- `mypulp` はサイトで紹介されている PuLP のラッパー。Gurobi の全機能を代替するものではない。
+- サイトで紹介される商用ツール OptSeq、SCOP の利用環境は上のコマンドに含まない。必要な章で別途確認する。
+- インストールが完了しても、全章の実行を保証するものではない。各題材で import・求解・可視化を確認する。
 
 ## 導入確認と起動
 
@@ -37,6 +48,9 @@ JupyterLab の起動には上記の開発用パッケージが必要。エージ
 `gurobipy` の配布には小規模モデル向けの制限付きライセンスが含まれる。これは無料のオープンソース版ではなく、利用条件やモデルサイズの制限がある。より大きな問題を解く場合は、利用資格に合ったライセンスを別途設定する。ライセンス情報は Git に含めない。
 
 ## 参照先
+
+- [opt100 の動作環境・ライブラリ一覧](https://scmopt.github.io/opt100//)
+- [Python 最新版](https://www.python.org/downloads/)
 
 - [Gurobi Python のインストール](https://support.gurobi.com/hc/en-us/articles/360044290292-How-do-I-install-Gurobi-for-Python)
 - [Gurobi 制限付きライセンス](https://support.gurobi.com/hc/en-us/articles/360051597492-How-do-I-resolve-a-Model-too-large-for-size-limited-Gurobi-license-error)
