@@ -10,6 +10,8 @@
 
 ## エージェント
 
+Python 環境の導入方法は [Python 環境](document/python-environment.md)を参照してください。
+
 - `AGENTS.md`: 共通ルールとブランチ・コミット方針。
 - `CLAUDE.md`: Claude Code から共通ルールを読み込む入口。
 - `.claude/settings.json`: 編集・基本操作・Python 実行・git push・gh の許可とインストールの禁止。
