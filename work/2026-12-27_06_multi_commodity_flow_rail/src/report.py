@@ -87,7 +87,7 @@ def plot(data, plans):
     used = {name: audit(data, *plan)["used"] for name, plan in plans.items()}
     arcs = [a for a in data.rail if data.rail[a][1] and any(u[a] for u in used.values())]
     fig = charts.grouped(
-        "幹線の岡山〜福岡と名古屋→東京は、枠がほとんど残らない",
+        "提案では、名古屋→東京と岡山→広島の枠を使い切る",
         "枠の使用率（%）",
         ["→".join(a) for a in arcs],
         {name: [100 * u[a] / data.rail[a][1] for a in arcs] for name, u in used.items()},
