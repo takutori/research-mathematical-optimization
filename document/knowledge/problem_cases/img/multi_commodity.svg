@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 510" width="900" fill="#222" font-family="Yu Gothic, Meiryo, Hiragino Sans, sans-serif">
+<title>多品種流の4つの問題</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#6A5FD0"/></marker><marker id="b" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#16805E"/></marker></defs>
+<rect width="680" height="510" fill="white"/>
+<text x="40" y="50" font-size="14" text-anchor="start" font-weight="bold">1. 多品種流</text>
+<rect x="157" y="121" width="56" height="26" fill="#DADADA"/>
+<rect x="40" y="75" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="62.0" y="93" font-size="12" text-anchor="middle" font-weight="normal">A発</text>
+<rect x="286" y="75" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="308.0" y="93" font-size="12" text-anchor="middle" font-weight="normal">A着</text>
+<rect x="40" y="165" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="62.0" y="183" font-size="12" text-anchor="middle" font-weight="normal">B発</text>
+<rect x="286" y="165" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="308.0" y="183" font-size="12" text-anchor="middle" font-weight="normal">B着</text>
+<circle cx="145" cy="134" r="12" fill="#EFEFEF" stroke="#5E5E5E"/>
+<circle cx="225" cy="134" r="12" fill="#EFEFEF" stroke="#5E5E5E"/>
+<path d="M84 96 L132 126" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M157 129 L211 129" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M236 127 L283 97" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M84 174 L133 143" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M157 140 L211 140" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M236 141 L283 173" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M84 82 L283 82" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<text x="185" y="73" font-size="12" text-anchor="middle" font-weight="normal">Aを2</text>
+<text x="185" y="112" font-size="12" text-anchor="middle" font-weight="normal">上限5</text>
+<text x="185" y="166" font-size="12" text-anchor="middle" font-weight="normal">Aを3、Bを2</text>
+<text x="40" y="218" font-size="12" text-anchor="start" font-weight="normal">枝の上限は、AとBの合計で守る</text>
+<text x="350" y="50" font-size="14" text-anchor="start" font-weight="bold">2. 多品種輸送</text>
+<rect x="350" y="75" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="378.0" y="93" font-size="12" text-anchor="middle" font-weight="normal">工場1</text>
+<rect x="350" y="165" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="378.0" y="183" font-size="12" text-anchor="middle" font-weight="normal">工場2</text>
+<rect x="584" y="70" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="612.0" y="88" font-size="12" text-anchor="middle" font-weight="normal">顧客1</text>
+<rect x="584" y="120" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="612.0" y="138" font-size="12" text-anchor="middle" font-weight="normal">顧客2</text>
+<rect x="584" y="170" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="612.0" y="188" font-size="12" text-anchor="middle" font-weight="normal">顧客3</text>
+<path d="M406 84 L581 84" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M406 173 L581 140" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M406 94 L581 128" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M406 184 L581 184" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<text x="350" y="218" font-size="12" text-anchor="start" font-weight="normal">工場の能力を、AとBで分け合う</text>
+<text x="40" y="280" font-size="14" text-anchor="start" font-weight="bold">3. 多品種ネットワーク設計</text>
+<rect x="40" y="305" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="62.0" y="323" font-size="12" text-anchor="middle" font-weight="normal">A発</text>
+<rect x="286" y="305" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="308.0" y="323" font-size="12" text-anchor="middle" font-weight="normal">A着</text>
+<rect x="40" y="395" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="62.0" y="413" font-size="12" text-anchor="middle" font-weight="normal">B発</text>
+<rect x="286" y="395" width="44" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="308.0" y="413" font-size="12" text-anchor="middle" font-weight="normal">B着</text>
+<circle cx="145" cy="364" r="12" fill="#EFEFEF" stroke="#5E5E5E"/>
+<circle cx="225" cy="364" r="12" fill="#EFEFEF" stroke="#5E5E5E"/>
+<path d="M84 326 L132 356" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M157 359 L211 359" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M236 357 L283 327" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M84 404 L133 373" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M157 370 L211 370" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M236 371 L283 403" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M84 312 L286 312" fill="none" stroke="#8A8A8A" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M84 416 L286 416" fill="none" stroke="#8A8A8A" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="185" y="303" font-size="12" text-anchor="middle" font-weight="normal">開通しない</text>
+<text x="185" y="342" font-size="12" text-anchor="middle" font-weight="normal">開通する</text>
+<text x="40" y="448" font-size="12" text-anchor="start" font-weight="normal">開通料がかかるので、枝をまとめる</text>
+<text x="350" y="280" font-size="14" text-anchor="start" font-weight="bold">4. サービス・ネットワーク設計</text>
+<rect x="350" y="305" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="378.0" y="323" font-size="12" text-anchor="middle" font-weight="normal">A発</text>
+<rect x="350" y="395" width="56" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="378.0" y="413" font-size="12" text-anchor="middle" font-weight="normal">B発</text>
+<rect x="462" y="350" width="50" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="487.0" y="368" font-size="12" text-anchor="middle" font-weight="normal">中継</text>
+<rect x="590" y="350" width="50" height="28" rx="4" fill="#EFEFEF" stroke="#5E5E5E"/>
+<text x="615.0" y="368" font-size="12" text-anchor="middle" font-weight="normal">東京</text>
+<path d="M406 312 L615 312 L615 350" fill="none" stroke="#8A8A8A" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M406 324 L459 355" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M512 359 L587 359" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<path d="M406 404 L459 373" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<path d="M512 370 L587 370" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<text x="510" y="303" font-size="12" text-anchor="middle" font-weight="normal">直行しない</text>
+<text x="550" y="342" font-size="12" text-anchor="middle" font-weight="normal">トラック2台</text>
+<text x="487" y="396" font-size="12" text-anchor="middle" font-weight="normal">積み替え</text>
+<text x="350" y="448" font-size="12" text-anchor="start" font-weight="normal">荷物の経路と、トラックを決める</text>
+<path d="M40 480 L70 480" fill="none" stroke="#6A5FD0" stroke-width="2" marker-end="url(#a)"/>
+<text x="80" y="484" font-size="12" text-anchor="start" font-weight="normal">荷物A</text>
+<path d="M150 480 L180 480" fill="none" stroke="#16805E" stroke-width="2" marker-end="url(#b)"/>
+<text x="190" y="484" font-size="12" text-anchor="start" font-weight="normal">荷物B</text>
+<path d="M260 480 L290 480" fill="none" stroke="#8A8A8A" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="300" y="484" font-size="12" text-anchor="start" font-weight="normal">使わない枝</text>
+</svg>
