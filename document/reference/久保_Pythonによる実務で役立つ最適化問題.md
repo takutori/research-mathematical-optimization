@@ -27,5 +27,5 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | 題材 | 状況 | 補足 |
 | --- | --- | --- |
 | [最短路問題](https://scmopt.github.io/opt100/03sp.html) | 学習済み | 知識は [問題ケース早見表](../knowledge/problem_cases.md)、案件は `work/2026-12-27_01`〜`03` |
-| [最短路の列挙](https://scmopt.github.io/opt100/04k-shortest-paths.html) | 次に学ぶ | 第k最短路は networkx の `shortest_simple_paths`、全パスの列挙は Graphillion を使う。Graphillion は未導入（[Python 環境](../python-environment.md)） |
-| [最小木問題](https://scmopt.github.io/opt100/05mst.html) | 未着手 | |
+| [最短路の列挙](https://scmopt.github.io/opt100/04k-shortest-paths.html) | 学習済み | 案件は作らず、[多目的最適化](../knowledge/problem_cases/multi_objective.md) を知識にまとめた。第k最短路は networkx の `shortest_simple_paths`、全パスの列挙は Graphillion（未導入。[Python 環境](../python-environment.md)）を使う |
+| [最小木問題](https://scmopt.github.io/opt100/05mst.html) | 次に学ぶ | |
