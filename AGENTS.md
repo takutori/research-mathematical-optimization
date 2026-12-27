@@ -5,11 +5,22 @@
 ## フォルダ構成
 
 - 学習に使う本や論文の情報は `document/reference/` にまとめる。
-- 学習対象ごとのプロジェクトは `work/<プロジェクト名>/` に置き、その中に以下のフォルダを作る。
+- 学習対象ごとのプロジェクトは `work/<プロジェクト名>/` に置く。
+  - `problem_statement.md`: 問題設定、業務要件、入力データの説明、出典。演習の問題文にはこのファイル名を使う。
   - `src/`: 実装コード。
   - `output/`: 最適化結果のグラフなどの出力物。
   - `notebook/`: 学習・実験用のノートブック。
 - 覚えておきたいことや、他の問題でも使える知識は `document/knowledge/` にまとめる。
+
+## 共通スキル
+
+| スキル名・共通手順 | 使う場面 | Codex | Claude Code |
+| --- | --- | --- | --- |
+| [optimization-case-study](document/skills/optimization-case-study.md) | 実在企業・自治体を参考に演習を作り、問題理解・数式化・実装・実験を段階的に進める。途中からの再開にも使う。 | `$optimization-case-study` | `/optimization-case-study` |
+
+- 具体的な指示は `document/skills/<スキル名>.md` に集約する。該当するスキルを使うときは共通手順を読む。
+- Codex の `.agents/skills/<スキル名>/SKILL.md` と Claude Code の `.claude/skills/<スキル名>/SKILL.md` には、名前、使う場面、共通手順への導線を置く。
+- スキルを追加・変更・削除するときは、共通手順、両方の入口、この一覧の整合性を確認する。
 
 ## 学習で注目すること
 
