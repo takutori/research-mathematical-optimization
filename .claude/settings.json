@@ -42,12 +42,20 @@
       "Bash(basename *)",
       "Bash(dirname *)",
       "Bash(realpath *)",
-      "Bash(uv run --no-sync --no-managed-python *)"
+      "Bash(uv run --no-sync --no-managed-python *)",
+      "Bash(pdftotext *)"
     ],
     "ask": [
       "Bash(git reset *)",
       "Bash(git clean *)",
-      "Bash(git rebase *)"
+      "Bash(git rebase *)",
+      "Bash(git remote add *)",
+      "Bash(git remote set-url *)",
+      "Bash(gh gist *)",
+      "Bash(gh secret *)",
+      "Bash(gh ssh-key *)",
+      "Bash(gh repo create *)",
+      "Bash(gh repo edit *)"
     ],
     "deny": [
       "Bash(pip install *)",
@@ -65,7 +73,17 @@
       "Bash(pnpm install *)",
       "Bash(yarn add *)",
       "Bash(conda install *)",
-      "Bash(poetry install *)"
+      "Bash(poetry install *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.config/gh/**)",
+      "Read(~/gurobi.lic)"
     ]
   },
   "env": {
