@@ -1,0 +1,13 @@
+{
+  "pallets_per_trip": 16,
+  "handling_yen_per_pallet": 500,
+  "max_trips": 38,
+  "arrivals_per_week": {
+    "仙台": 4,
+    "埼玉": 12,
+    "名古屋": 9,
+    "大阪": 9,
+    "広島": 5,
+    "福岡": 5
+  }
+}
