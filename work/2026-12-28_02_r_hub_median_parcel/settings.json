@@ -1,0 +1,9 @@
+{
+  "hubs": 3,
+  "links": 2,
+  "yen_per_km": {
+    "collect": 20,
+    "trunk": 10,
+    "deliver": 20
+  }
+}

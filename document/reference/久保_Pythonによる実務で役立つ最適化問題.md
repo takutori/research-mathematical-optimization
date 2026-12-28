@@ -38,5 +38,7 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [最大クリーク問題](https://scmopt.github.io/opt100/18clique.html) | 実装は飛ばす | 同上。彩色の下限として使った |
 | [グラフ彩色問題](https://scmopt.github.io/opt100/19gcp.html) | 学習済み | 知識は同上、案件は `work/2026-12-27_10` |
 | [マッチング問題](https://scmopt.github.io/opt100/30matching.html) | 飛ばす | 見分け方だけ [第2巻の早見表](../knowledge/problem_cases_vol2_assignment.md) にまとめた |
-| [割当問題](https://scmopt.github.io/opt100/33ap.html) | 実装は飛ばす | 同上。一般化割当は、施設配置と合わせて扱う |
+| [割当問題](https://scmopt.github.io/opt100/33ap.html) | 実装は飛ばす | 同上。一般化割当は、倉庫の案件（`work/2026-12-28_01`）の受け持ちの部分で使った |
 | [2次割当問題](https://scmopt.github.io/opt100/34qap.html) | 学習済み | 知識は [2次割当](../knowledge/problem_cases/quadratic_assignment.md)、案件は `work/2026-12-28_00`。線形順序付けは説明だけ |
+| [Weber問題](https://scmopt.github.io/opt100/39Weber.html) | 実装は飛ばす | 知識は [施設配置](../knowledge/problem_cases/facility_location.md) |
+| [k-メディアン問題](https://scmopt.github.io/opt100/40kmedian.html) | 学習済み | 知識は [施設配置](../knowledge/problem_cases/facility_location.md) と [ハブの配置](../knowledge/problem_cases/hub_location.md)、案件は `work/2026-12-28_01`（容量制約付き）と `02`（r-割当のハブ）。非線形施設配置は説明だけ |
