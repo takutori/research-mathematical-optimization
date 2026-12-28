@@ -1,0 +1,15 @@
+{
+  "seed": 20261228,
+  "workers": 8,
+  "python": "3.14.11",
+  "gurobi": "14.0.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "relax": [
+    "棚を広げる",
+    "棚を作る工程を増やす",
+    "お客さんへの納期を延ばす",
+    "置けない工程にも置く"
+  ],
+  "seconds": 154.3
+}

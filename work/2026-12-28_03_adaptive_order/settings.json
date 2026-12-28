@@ -1,0 +1,12 @@
+{
+  "holding_yen": 30,
+  "shortage_yen": 300,
+  "delivery_yen": 2500,
+  "truck_case": 180,
+  "freezer_case": 220,
+  "max_days": 3,
+  "shortage_rate": 0.03,
+  "lot_case": 5,
+  "stop_start_rate": 0.02,
+  "stop_mean_days": 2.5
+}
