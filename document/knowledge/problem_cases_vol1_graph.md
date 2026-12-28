@@ -67,7 +67,7 @@
 | --- | --- | --- | --- |
 | [多目的最適化](problem_cases/multi_objective.md) | 目的どうしの折り合い | 費用と時間など、両立しない目的が二つ以上ある | 重み付き和やε制約法で目的を一つに直す。候補を並べるならラベル法 |
 
-数式の書き方で迷ったら [定式化の選び方](formulation_selection.md) を見る。
+数式の書き方で迷ったら [定式化の選び方](formulation_selection.md) を、「もし〜なら」の書き方は [テクニック集の Big M](modeling_techniques.md#1-big-m) を見る。
 
 ## 数式での見分け方
 
