@@ -37,3 +37,6 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [グラフ分割問題](https://scmopt.github.io/opt100/17gpp.html) | 実装は飛ばす | 知識は [グラフ彩色と、最大クリーク・グラフ分割](../knowledge/problem_cases/graph_coloring.md) |
 | [最大クリーク問題](https://scmopt.github.io/opt100/18clique.html) | 実装は飛ばす | 同上。彩色の下限として使った |
 | [グラフ彩色問題](https://scmopt.github.io/opt100/19gcp.html) | 学習済み | 知識は同上、案件は `work/2026-12-27_10` |
+| [マッチング問題](https://scmopt.github.io/opt100/30matching.html) | 飛ばす | 見分け方だけ [第2巻の早見表](../knowledge/problem_cases_vol2_assignment.md) にまとめた |
+| [割当問題](https://scmopt.github.io/opt100/33ap.html) | 実装は飛ばす | 同上。一般化割当は、施設配置と合わせて扱う |
+| [2次割当問題](https://scmopt.github.io/opt100/34qap.html) | 学習済み | 知識は [2次割当](../knowledge/problem_cases/quadratic_assignment.md)、案件は `work/2026-12-28_00`。線形順序付けは説明だけ |
