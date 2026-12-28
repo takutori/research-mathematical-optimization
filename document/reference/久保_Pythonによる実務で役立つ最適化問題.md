@@ -44,5 +44,5 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [k-メディアン問題](https://scmopt.github.io/opt100/40kmedian.html) | 学習済み | 知識は [施設配置](../knowledge/problem_cases/facility_location.md) と [ハブの配置](../knowledge/problem_cases/hub_location.md)、案件は `work/2026-12-28_01`（容量制約付き）と `02`（r-割当のハブ）。非線形施設配置は説明だけ |
 | [在庫最適化問題](https://scmopt.github.io/opt100/48newsboy.html) | 学習済み | 知識は [在庫](../knowledge/problem_cases/inventory.md)、案件は `work/2026-12-28_03`（適応型と途絶）、`04`（安全在庫配置）、`05`（複数品目の経済発注量）。新聞売り子と複数エシェロンは説明だけ |
 | [動的ロットサイズ決定問題](https://scmopt.github.io/opt100/51lotsize.html) | 学習済み | 知識は [ロットサイズ](../knowledge/problem_cases/lot_sizing.md)、案件は `work/2026-12-28_06`（多段階・多品目）。1品目と単段階は説明だけ |
-| [巡回セールスマン問題](https://scmopt.github.io/opt100/57tsp.html) | 学習済み | 知識は [巡回セールスマン](../knowledge/problem_cases/traveling_salesman.md)。説明だけ |
-| [時間枠付き巡回セールスマン問題](https://scmopt.github.io/opt100/58twtsp.html) | 学習済み | 知識は [巡回セールスマン](../knowledge/problem_cases/traveling_salesman.md#5-時刻の約束がある時間枠付き)。説明だけ |
+| [巡回セールスマン問題](https://scmopt.github.io/opt100/57tsp.html) | 学習済み | 知識は [巡回セールスマン](../knowledge/problem_cases/traveling_salesman.md)、案件は `work/2026-12-28_08`（塗装の色の順番）、`_09`（倉庫のピッキング）。階層的は説明だけ |
+| [時間枠付き巡回セールスマン問題](https://scmopt.github.io/opt100/58twtsp.html) | 学習済み | 知識は [巡回セールスマン](../knowledge/problem_cases/traveling_salesman.md#5-時刻の約束がある時間枠付き)、案件は `work/2026-12-28_07`（保守点検の訪問。オリエンテーリングと合わせた形） |

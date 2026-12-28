@@ -1,0 +1,8 @@
+{
+  "aisles": 8,
+  "bays": 10,
+  "aisle_m": 4,
+  "bay_m": 2,
+  "middle": 5,
+  "heavy_first": true
+}

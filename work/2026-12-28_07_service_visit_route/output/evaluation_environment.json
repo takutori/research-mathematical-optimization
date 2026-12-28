@@ -1,0 +1,13 @@
+{
+  "seed": 20261228,
+  "workers": 6,
+  "relax": [
+    "残業する",
+    "約束を遅らせてもらう",
+    "必須を別の日に回す"
+  ],
+  "python": "3.14.11",
+  "gurobi": "14.0.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}
