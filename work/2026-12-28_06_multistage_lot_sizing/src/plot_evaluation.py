@@ -3,6 +3,7 @@
 import pandas as pd
 
 from . import charts
+from .report import PLAN
 from .solver import RELAX, ROOT
 
 LABELS = {
@@ -156,7 +157,8 @@ def main():
     ]
     tables = {LABELS[n]: t for n, t in data.items()}
     path = ROOT / "output/evaluation.html"
-    charts.export(path, "多段階・多品目のロットサイズの検証", tiles, figures(data), tables)
+    images = [(PLAN[0], ROOT / PLAN[1])]
+    charts.export(path, "多段階・多品目のロットサイズの検証", tiles, figures(data), tables, images)
 
 
 if __name__ == "__main__":

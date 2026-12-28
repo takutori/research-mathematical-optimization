@@ -8,6 +8,7 @@ from .solver import ROOT, audit, read_data, solve, stagewise
 
 COLORS = {"組立": "#2a78d6", "塗装": "#12805c", "プレス": "#a86400"}
 SETUP = "#c3c9d0"
+PLAN = ("最適な生産計画（基本条件）", "output/optimal_plan.png")
 
 
 def plans_of(data):
@@ -118,6 +119,95 @@ def picture(data, plans, path):
     draw.save(fig, path)
 
 
+def blocks(ax, data, plan):
+    """工程ごとの帯に、日ごとの仕事を、かかる時間の長さで並べる。1日の幅が480分に当たる。"""
+    full = max(max(v) for v in data.capacity.values())
+    stages = list(data.capacity)[::-1]
+    for row, stage in enumerate(stages):
+        for t, limit in enumerate(data.capacity[stage]):
+            ax.barh(row, 0.96 * limit / full, 0.8, t + 0.52, color="#f1f3f5", zorder=0)
+            left = t + 0.52
+            for p, v in data.items.items():
+                amount = plan.get((p, t), 0)
+                if v.stage != stage or not amount:
+                    continue
+                prepare, run = (0.96 * n / full for n in (v.setup_minutes, v.minutes * amount))
+                ax.barh(row, prepare, 0.8, left, color=SETUP)
+                ax.barh(row, run, 0.8, left + prepare, color=COLORS[stage], ec="white", lw=1.5)
+                name = p.removeprefix("塗装").replace("・", "\n")
+                place = {"ha": "center", "va": "center", "fontsize": 10, "color": "white"}
+                ax.text(left + prepare + run / 2, row, f"{name}\n{amount:,}", **place)
+                left += prepare + run
+    ax.set_yticks(range(len(stages)), stages, fontsize=14)
+    ax.set_ylim(len(stages) - 0.5, -0.5)
+
+
+def flow(ax, data, plan, stock, p):
+    """製品の、作る量、出荷する量、日の終わりの残りを描く。"""
+    days = range(1, data.days + 1)
+    make = [plan.get((p, t), 0) for t in range(data.days)]
+    series = (
+        ("作る", make, COLORS["組立"]),
+        ("出荷", data.demand[p], "#e07b39"),
+        ("残り", stock[p], SETUP),
+    )
+    for k, (label, row, color) in enumerate(series):
+        spot = [t + 0.27 * (k - 1) for t in days]
+        ax.bar(spot, row, 0.25, color=color, label=label)
+        for x, n in zip(spot, row, strict=True):
+            if n:
+                ax.text(x, n + 3, f"{n:,.0f}", ha="center", fontsize=9.5, color=draw.INK)
+    ax.set_ylim(0, 165)
+    ax.set_yticks([])
+    ax.set_ylabel(p, rotation=0, ha="right", va="center", fontsize=13)
+
+
+def plan_picture(data, plan, path):
+    """一つの計画を、上に工程の予定、下に製品の作る量・出荷・残りとして、1枚に描く。
+
+    Parameters
+    ----------
+    data : Data
+        入力。
+    plan : dict
+        (品目, 日) から個数への対応。
+    path : pathlib.Path
+        保存先。
+    """
+    draw.canvas(1, 1)
+    plt.close()
+    found, products = audit(data, plan), list(data.demand)
+    shape = {"height_ratios": (5, *(1.15 for _ in products)), "sharex": True}
+    fig, axes = plt.subplots(1 + len(products), 1, figsize=(19, 13.5), **shape)
+    blocks(axes[0], data, plan)
+    for ax, p in zip(axes[1:], products, strict=True):
+        flow(ax, data, plan, found["stock"], p)
+    for ax in axes:
+        ax.spines[["top", "right", "left"]].set_visible(False)
+        ax.tick_params(length=0)
+        for t in range(data.days + 1):
+            ax.axvline(t + 0.5, color="#c9ced4", lw=0.8, zorder=0)
+    axes[0].set_xlim(0.5, data.days + 0.5)
+    axes[0].tick_params(labeltop=True)
+    axes[0].set_xticks(
+        range(1, data.days + 1), [f"{t}日目" for t in range(1, data.days + 1)], fontsize=13
+    )
+    title = f"スチール家具工場の、最適な10日間の生産計画（費用 {found['value']:,.0f}円、段取り{len(plan)}回）"
+    fig.text(0.012, 0.975, title, fontsize=18, color=draw.INK)
+    axes[0].set_title(
+        "どの日に、何を、何個作るか（帯の長さが作業時間、数字が個数）\n", loc="left", fontsize=14
+    )
+    axes[1].set_title("製品の、作る量・出荷・日の終わりの残り（個）", loc="left", fontsize=14)
+    axes[1].legend(frameon=False, ncols=3, loc="lower right", bbox_to_anchor=(1, 0.95), fontsize=12)
+    note = (
+        "濃い灰色は段取り、薄い灰色は空いている時間。塗装の6日目は点検で半日だけ。"
+        "部品は、作った翌日から使える。1日の中の順番は決めていないので、並びは仮のもの。"
+    )
+    fig.text(0.012, 0.012, note, fontsize=12.5, color=draw.INK)
+    fig.tight_layout(rect=(0, 0.03, 1, 0.965))
+    draw.save(fig, path)
+
+
 def stage_costs(data, plan):
     """工程ごとの費用を求める。
 
@@ -159,7 +249,8 @@ def main():
     now, best = plans.values()
     rows = plan_rows(data, best)
     rows.to_csv(ROOT / "output/schedule.csv", index=False, encoding="utf-8-sig")
-    picture(data, plans, ROOT / "output/optimal_plan.png")
+    plan_picture(data, best, ROOT / PLAN[1])
+    picture(data, plans, ROOT / "output/plan_comparison.png")
     split = pd.DataFrame(
         {"plan": name, "stage": k, "setup_yen": a, "holding_yen": b}
         for name, plan in plans.items()
@@ -182,6 +273,7 @@ def main():
             "今のやり方の予定（個）": plan_rows(data, now),
             "費用の内訳": split,
         },
+        [(PLAN[0], ROOT / PLAN[1]), ("今のやり方との比較", ROOT / "output/plan_comparison.png")],
     )
 
 

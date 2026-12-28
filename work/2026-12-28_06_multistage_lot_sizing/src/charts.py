@@ -1,5 +1,6 @@
 """検証と計画の図に共通する、グラフの部品と HTML への保存。"""
 
+import base64
 import math
 from html import escape
 
@@ -257,7 +258,7 @@ def times(title, x_title, x, seconds, limit=None):
     return fig
 
 
-def export(path, title, tiles, parts, tables=None):
+def export(path, title, tiles, parts, tables=None, images=()):
     """図と元データの表を、一つの HTML にまとめて保存する。
 
     Parameters
@@ -272,12 +273,20 @@ def export(path, title, tiles, parts, tables=None):
         章の見出しごとの図。
     tables : dict of str to pandas.DataFrame, optional
         末尾に折りたたんで載せる表。
+    images : iterable of tuple of (str, pathlib.Path), optional
+        数字のすぐ下に埋め込む、(見出し, PNG の場所)。
     """
     body = "".join(
         f'<div class="tile"><span>{escape(k)}</span><strong>{escape(v)}</strong></div>'
         for k, v in tiles
     )
     html, first = [f'<div class="tiles">{body}</div>'], True
+    for heading, source in images:
+        code = base64.b64encode(source.read_bytes()).decode()
+        html.append(
+            f'<h2>{escape(heading)}</h2><div class="card">'
+            f'<img alt="{escape(heading)}" style="width:100%" src="data:image/png;base64,{code}"></div>'
+        )
     for heading, figs in parts.items():
         html.append(f"<h2>{escape(heading)}</h2>")
         for fig in figs:
