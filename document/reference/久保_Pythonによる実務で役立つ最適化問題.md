@@ -42,3 +42,4 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [2次割当問題](https://scmopt.github.io/opt100/34qap.html) | 学習済み | 知識は [2次割当](../knowledge/problem_cases/quadratic_assignment.md)、案件は `work/2026-12-28_00`。線形順序付けは説明だけ |
 | [Weber問題](https://scmopt.github.io/opt100/39Weber.html) | 実装は飛ばす | 知識は [施設配置](../knowledge/problem_cases/facility_location.md) |
 | [k-メディアン問題](https://scmopt.github.io/opt100/40kmedian.html) | 学習済み | 知識は [施設配置](../knowledge/problem_cases/facility_location.md) と [ハブの配置](../knowledge/problem_cases/hub_location.md)、案件は `work/2026-12-28_01`（容量制約付き）と `02`（r-割当のハブ）。非線形施設配置は説明だけ |
+| [在庫最適化問題](https://scmopt.github.io/opt100/48newsboy.html) | 実装は未定 | 知識は [在庫](../knowledge/problem_cases/inventory.md) |
