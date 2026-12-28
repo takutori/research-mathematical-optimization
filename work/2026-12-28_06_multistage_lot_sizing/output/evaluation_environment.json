@@ -1,0 +1,9 @@
+{
+  "seed": 20261228,
+  "workers": 6,
+  "python": "3.14.11",
+  "gurobi": "14.0.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "seconds": 307.7
+}
