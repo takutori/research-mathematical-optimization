@@ -52,3 +52,4 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [集合被覆問題](https://scmopt.github.io/opt100/74scp.html) | 学習済み | 知識は [集合被覆](../knowledge/problem_cases/set_covering.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#集合被覆問題)。説明だけで、案件は作らない |
 | [数分割問題](https://scmopt.github.io/opt100/76npp.html) | 学習済み | 知識は [数分割](../knowledge/problem_cases/number_partitioning.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#数分割問題)。説明だけで、案件は作らない |
 | [ナップサック問題](https://scmopt.github.io/opt100/77mkp.html) | 学習済み | 知識は [ナップサック](../knowledge/problem_cases/knapsack.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#ナップサック問題)。説明だけで、案件は作らない |
+| [スケジューリング問題](https://scmopt.github.io/opt100/78jssp.html) | 学習済み | 知識は [スケジューリング](../knowledge/problem_cases/scheduling.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#スケジューリング問題)。説明だけで、案件は作らない |

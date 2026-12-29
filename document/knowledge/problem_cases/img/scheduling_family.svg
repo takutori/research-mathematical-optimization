@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="800" fill="#222" font-family="Yu Gothic, Meiryo, Hiragino Sans, sans-serif">
+<title>スケジューリングの5つの問題</title>
+<rect width="640" height="520" fill="white"/>
+<text x="24" y="28" font-size="13" font-weight="bold">1機械・完了時刻の和：短い順に並べて、和は12</text>
+<text x="24" y="57" font-size="12" fill="#444" text-anchor="start">機械</text>
+<rect x="170" y="38" width="50" height="30" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="195" y="57" font-size="12" text-anchor="middle">B</text>
+<rect x="220" y="38" width="100" height="30" rx="4" fill="#FBEAE3" stroke="#B0502B"/>
+<text x="270" y="57" font-size="12" text-anchor="middle">C</text>
+<rect x="320" y="38" width="250" height="30" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="445" y="57" font-size="12" text-anchor="middle">A</text>
+<text x="24" y="100" font-size="13" font-weight="bold">1機械・総納期遅れ：納期を見て並べて、遅れは0</text>
+<text x="24" y="129" font-size="12" fill="#444" text-anchor="start">機械</text>
+<rect x="170" y="110" width="250" height="30" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="295" y="129" font-size="12" text-anchor="middle">A（納期5）</text>
+<rect x="420" y="110" width="100" height="30" rx="4" fill="#FBEAE3" stroke="#B0502B"/>
+<text x="470" y="129" font-size="12" text-anchor="middle">C（納期7）</text>
+<rect x="520" y="110" width="50" height="30" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="545" y="129" font-size="12" text-anchor="middle">B</text>
+<text x="578" y="129" font-size="12" fill="#444" text-anchor="start">納期8</text>
+<text x="24" y="172" font-size="13" font-weight="bold">順列フローショップ：XもYも切断→塗装。5で終わる</text>
+<text x="24" y="201" font-size="12" fill="#444" text-anchor="start">切断機</text>
+<text x="24" y="237" font-size="12" fill="#444" text-anchor="start">塗装機</text>
+<rect x="170" y="182" width="50" height="30" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="195" y="201" font-size="12" text-anchor="middle">X</text>
+<rect x="220" y="182" width="150" height="30" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="295" y="201" font-size="12" text-anchor="middle">Y</text>
+<rect x="220" y="218" width="150" height="30" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="295" y="237" font-size="12" text-anchor="middle">X</text>
+<rect x="370" y="218" width="50" height="30" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="395" y="237" font-size="12" text-anchor="middle">Y</text>
+<text x="24" y="280" font-size="13" font-weight="bold">ジョブショップ：Yだけ塗装→切断。4で終わる</text>
+<text x="24" y="309" font-size="12" fill="#444" text-anchor="start">切断機</text>
+<text x="24" y="345" font-size="12" fill="#444" text-anchor="start">塗装機</text>
+<rect x="170" y="290" width="50" height="30" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="195" y="309" font-size="12" text-anchor="middle">X</text>
+<rect x="220" y="290" width="150" height="30" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="295" y="309" font-size="12" text-anchor="middle">Y</text>
+<rect x="170" y="326" width="50" height="30" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="195" y="345" font-size="12" text-anchor="middle">Y</text>
+<rect x="220" y="326" width="150" height="30" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="295" y="345" font-size="12" text-anchor="middle">X</text>
+<text x="24" y="388" font-size="13" font-weight="bold">資源制約付きプロジェクト：同時に3人まで。5で終わる</text>
+<text x="24" y="441" font-size="12" fill="#444" text-anchor="start">作業員（縦が人数）</text>
+<rect x="170" y="398" width="200" height="26" rx="4" fill="#FBEAE3" stroke="#B0502B"/>
+<text x="270" y="415" font-size="12" text-anchor="middle">Q（1人）</text>
+<rect x="170" y="424" width="100" height="52" rx="4" fill="#E9E7FB" stroke="#534AB7"/>
+<text x="220" y="454" font-size="12" text-anchor="middle">P（2人）</text>
+<rect x="270" y="424" width="100" height="52" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="320" y="454" font-size="12" text-anchor="middle">R（2人）</text>
+<rect x="370" y="398" width="50" height="78" rx="4" fill="#EFEFEF" stroke="#8A8A8A"/>
+<text x="395" y="441" font-size="12" text-anchor="middle">S</text>
+<text x="428" y="441" font-size="12" fill="#444" text-anchor="start">Sは3人。Pの後</text>
+<line x1="170" y1="486" x2="570" y2="486" stroke="#8A8A8A"/>
+<text x="24" y="504" font-size="12" fill="#444" text-anchor="start">時刻</text>
+<text x="170" y="504" font-size="12" fill="#444" text-anchor="middle">0</text>
+<text x="220" y="504" font-size="12" fill="#444" text-anchor="middle">1</text>
+<text x="270" y="504" font-size="12" fill="#444" text-anchor="middle">2</text>
+<text x="320" y="504" font-size="12" fill="#444" text-anchor="middle">3</text>
+<text x="370" y="504" font-size="12" fill="#444" text-anchor="middle">4</text>
+<text x="420" y="504" font-size="12" fill="#444" text-anchor="middle">5</text>
+<text x="470" y="504" font-size="12" fill="#444" text-anchor="middle">6</text>
+<text x="520" y="504" font-size="12" fill="#444" text-anchor="middle">7</text>
+<text x="570" y="504" font-size="12" fill="#444" text-anchor="middle">8</text>
+</svg>
