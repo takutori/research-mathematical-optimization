@@ -13,6 +13,7 @@
 
 - [第1巻：グラフ・ネットワーク](problem_cases_vol1_graph.md)
 - [第2巻：割当・施設配置・在庫・巡回](problem_cases_vol2_assignment.md)
+- [第3巻：配送計画・パッキング・スケジューリング](problem_cases_vol3_routing.md)
 
 ## 用語
 

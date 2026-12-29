@@ -7,5 +7,5 @@ AGENTS.md と対象案件の合意事項を確認する。一緒に学ぶ場合�
 3. 採用法を原票の小例から導く。動的計画法なら何を状態に含めれば将来が決まるか、初期値・遷移・評価順・終了条件を示し、捨てた候補が最適解を損なわない理由を証明する。他の方法でも成立条件と限界を説明する。
 4. 既存環境と要件からライブラリまたは自前実装を選び、選択の根拠、適用できなくなる条件、実装後の比較計画を案件直下の solution_method.md に残す。次は [実装](optimization-implementation.md)。
 5. 学んだ問題ケースを二つに分けて残す。
-   - 早見表は書籍の巻ごとに分け、`document/knowledge/problem_cases_vol<巻>_<分野>.md` とする。第1巻は [グラフとネットワーク](../knowledge/problem_cases_vol1_graph.md)、第2巻は [割当・施設配置・在庫・巡回](../knowledge/problem_cases_vol2_assignment.md)。似た問題をグループにまとめ、グループごとの表に、問題名、要するに何を決めるか、見分け方、主な解法を1行で書き、「数式での見分け方」に骨組みの式と目印を加える。
+   - 早見表は書籍の巻ごとに分け、`document/knowledge/problem_cases_vol<巻>_<分野>.md` とする。第1巻は [グラフとネットワーク](../knowledge/problem_cases_vol1_graph.md)、第2巻は [割当・施設配置・在庫・巡回](../knowledge/problem_cases_vol2_assignment.md)、第3巻は [配送計画・パッキング・スケジューリング](../knowledge/problem_cases_vol3_routing.md)。似た問題をグループにまとめ、グループごとの表に、問題名、要するに何を決めるか、見分け方、主な解法を1行で書き、「数式での見分け方」に骨組みの式と目印を加える。
    - 詳細は `document/knowledge/problem_cases/<問題名>.md` に置き、表からリンクする。見分け方、記号表、定式化、解法の選択条件、実装の設計、検算例、実行不能時の調べ方、出典を書く。数式は [数式化](optimization-formulation.md) の手順4の基準を満たす。
