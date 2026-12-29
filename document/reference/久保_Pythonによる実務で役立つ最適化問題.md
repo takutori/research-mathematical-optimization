@@ -47,3 +47,4 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [巡回セールスマン問題](https://scmopt.github.io/opt100/57tsp.html) | 学習済み | 知識は [巡回セールスマン](../knowledge/problem_cases/traveling_salesman.md)、案件は `work/2026-12-28_08`（塗装の色の順番）、`_09`（倉庫のピッキング）。階層的は説明だけ |
 | [時間枠付き巡回セールスマン問題](https://scmopt.github.io/opt100/58twtsp.html) | 学習済み | 知識は [巡回セールスマン](../knowledge/problem_cases/traveling_salesman.md#5-時刻の約束がある時間枠付き)、案件は `work/2026-12-28_07`（保守点検の訪問。オリエンテーリングと合わせた形） |
 | [配送計画問題](https://scmopt.github.io/opt100/61vrp.html) | 学習中 | 知識は [配送計画](../knowledge/problem_cases/vehicle_routing.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md)。案件はまだない |
+| [Euler閉路問題](https://scmopt.github.io/opt100/64euler.html) | 学習済み | 知識は [枝巡回](../knowledge/problem_cases/arc_routing.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#euler閉路問題)、案件は `work/2026-12-29_04`（道路点検。中国郵便配達人と田舎の郵便配達人）、`_05`（ごみ収集。容量制約付き枝巡回）、`_06`（直送便の帰り荷。空輸送最小化） |
