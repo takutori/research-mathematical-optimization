@@ -1,0 +1,14 @@
+{
+  "seed": 20261229,
+  "workers": 6,
+  "limit_s": 20,
+  "relax": [
+    "バスを借りる",
+    "便を断る",
+    "準備の時間を縮める"
+  ],
+  "python": "3.14.11",
+  "gurobi": "14.0.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}

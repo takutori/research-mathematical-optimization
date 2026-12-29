@@ -1,0 +1,13 @@
+{
+  "depot_km": [
+    14,
+    11
+  ],
+  "capacity": 10,
+  "trucks": 11,
+  "max_stops": 3,
+  "min_drop": 2,
+  "truck_yen": 20000,
+  "minute_yen": 60,
+  "visit_yen": 1500
+}
