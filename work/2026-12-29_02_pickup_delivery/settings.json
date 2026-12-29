@@ -1,0 +1,9 @@
+{
+  "capacity": 8,
+  "trucks": 5,
+  "max_jobs": 4,
+  "start": "7:00",
+  "end": "17:00",
+  "truck_yen": 18000,
+  "minute_yen": 60
+}

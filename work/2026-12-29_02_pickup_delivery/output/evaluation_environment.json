@@ -1,0 +1,14 @@
+{
+  "seed": 20261229,
+  "workers": 6,
+  "limit_s": 20,
+  "relax": [
+    "トラックを借りる",
+    "荷物を翌日に回す",
+    "納期を遅らせてもらう"
+  ],
+  "python": "3.14.11",
+  "gurobi": "14.0.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}
