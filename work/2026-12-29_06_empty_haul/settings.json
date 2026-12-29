@@ -1,0 +1,7 @@
+{
+  "trucks": 12,
+  "speed_kmh": 60,
+  "handling_minutes": 90,
+  "drive_limit_minutes": 540,
+  "duty_limit_minutes": 780
+}
