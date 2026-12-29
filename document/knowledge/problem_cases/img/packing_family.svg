@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="800" fill="#222" font-family="Yu Gothic, Meiryo, Hiragino Sans, sans-serif">
+<title>パッキングの仲間の関係</title>
+<rect width="600" height="480" fill="white"/>
+<g font-size="12" fill="#444"><rect x="225" y="16" width="14" height="14" fill="#E3F3EC" stroke="#16805E"/><text x="245" y="28">その問題で変わるところ</text></g>
+<text x="24" y="76" font-size="13" font-weight="bold">ビンパッキング</text>
+<rect x="225" y="46" width="150" height="50" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="300" y="67" font-size="12" text-anchor="middle">荷物を箱に入れ、</text>
+<text x="300" y="85" font-size="12" text-anchor="middle">箱の数を最小にする</text>
+<text x="24" y="146" font-size="13" font-weight="bold">カッティングストック</text>
+<rect x="225" y="116" width="150" height="50" rx="4" fill="#EFEFEF" stroke="#8A8A8A"/>
+<text x="300" y="137" font-size="12" text-anchor="middle">荷物を箱に入れ、</text>
+<text x="300" y="155" font-size="12" text-anchor="middle">箱の数を最小にする</text>
+<rect x="401" y="116" width="150" height="50" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="476" y="137" font-size="12" text-anchor="middle">同じ大きさの注文が</text>
+<text x="476" y="155" font-size="12" text-anchor="middle">大量にある</text>
+<text x="388" y="146" font-size="14" text-anchor="middle">+</text>
+<text x="24" y="216" font-size="13" font-weight="bold">変動サイズベクトル</text>
+<rect x="225" y="186" width="150" height="50" rx="4" fill="#EFEFEF" stroke="#8A8A8A"/>
+<text x="300" y="207" font-size="12" text-anchor="middle">荷物を箱に入れ、</text>
+<text x="300" y="225" font-size="12" text-anchor="middle">箱の数を最小にする</text>
+<rect x="401" y="186" width="150" height="50" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="476" y="207" font-size="12" text-anchor="middle">大きさが何種類もの量</text>
+<text x="476" y="225" font-size="12" text-anchor="middle">（重さと体積など）</text>
+<text x="388" y="216" font-size="14" text-anchor="middle">+</text>
+<text x="24" y="286" font-size="13" font-weight="bold">2次元パッキング</text>
+<rect x="225" y="256" width="150" height="50" rx="4" fill="#EFEFEF" stroke="#8A8A8A"/>
+<text x="300" y="277" font-size="12" text-anchor="middle">荷物を箱に入れ、</text>
+<text x="300" y="295" font-size="12" text-anchor="middle">箱の数を最小にする</text>
+<rect x="401" y="256" width="150" height="50" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="476" y="277" font-size="12" text-anchor="middle">大きさが形になる。</text>
+<text x="476" y="295" font-size="12" text-anchor="middle">置く場所も決める</text>
+<text x="388" y="286" font-size="14" text-anchor="middle">+</text>
+<text x="24" y="356" font-size="13" font-weight="bold">オンライン</text>
+<rect x="225" y="326" width="150" height="50" rx="4" fill="#EFEFEF" stroke="#8A8A8A"/>
+<text x="300" y="347" font-size="12" text-anchor="middle">荷物を箱に入れ、</text>
+<text x="300" y="365" font-size="12" text-anchor="middle">箱の数を最小にする</text>
+<rect x="401" y="326" width="150" height="50" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="476" y="347" font-size="12" text-anchor="middle">1つずつ届く。次の</text>
+<text x="476" y="365" font-size="12" text-anchor="middle">荷物は分からない</text>
+<text x="388" y="356" font-size="14" text-anchor="middle">+</text>
+<text x="24" y="426" font-size="13" font-weight="bold">確率的</text>
+<rect x="225" y="396" width="150" height="50" rx="4" fill="#EFEFEF" stroke="#8A8A8A"/>
+<text x="300" y="417" font-size="12" text-anchor="middle">荷物を箱に入れ、</text>
+<text x="300" y="435" font-size="12" text-anchor="middle">箱の数を最小にする</text>
+<rect x="401" y="396" width="150" height="50" rx="4" fill="#E3F3EC" stroke="#16805E"/>
+<text x="476" y="417" font-size="12" text-anchor="middle">1つずつ届く。大きさの</text>
+<text x="476" y="435" font-size="12" text-anchor="middle">確率は分かる</text>
+<text x="388" y="426" font-size="14" text-anchor="middle">+</text>
+</svg>
