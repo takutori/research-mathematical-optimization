@@ -1,0 +1,7 @@
+{
+  "office": "市役所",
+  "drive_kmh": 30,
+  "inspect_kmh": 15,
+  "limit_minutes": 120,
+  "limit_minutes_all": 330
+}

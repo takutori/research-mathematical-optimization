@@ -1,0 +1,15 @@
+{
+  "seed": 20261229,
+  "workers": 4,
+  "relax": [
+    "車を増やす",
+    "大きい車にする",
+    "後日に回す"
+  ],
+  "note": "測定中に、同じ計算機で別の計算が動いていた可能性がある",
+  "python": "3.14.11",
+  "gurobi": "14.0.0",
+  "networkx": "2.8.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}
