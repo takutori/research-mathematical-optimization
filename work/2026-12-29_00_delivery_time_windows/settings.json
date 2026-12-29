@@ -1,0 +1,9 @@
+{
+  "capacity": 12,
+  "start": "4:00",
+  "end": "13:00",
+  "work_limit": 240,
+  "max_stops": 4,
+  "truck_yen": 15000,
+  "minute_yen": 60
+}
