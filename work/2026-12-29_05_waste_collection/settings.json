@@ -1,0 +1,7 @@
+{
+  "depot": "工場",
+  "trucks": 3,
+  "capacity_kg": 3000,
+  "drive_kmh": 25,
+  "collect_kmh": 6
+}
