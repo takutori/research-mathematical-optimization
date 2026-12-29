@@ -92,7 +92,7 @@ $$
 \min\ \sum_{r\in R}c_rx_r\qquad\text{s.t.}\quad\boxed{\ \sum_{r\in R}a_{ir}x_r\ge1\ }\ (i\in V_0),\quad x_r\in\{0,1\}\ (r\in R)
 $$
 
-この形を**集合被覆問題**、「$=1$」なら**集合分割問題**という。台数を決めるなら $\sum_rx_r=m$ を足す。
+この形を[**集合被覆問題**](set_covering.md)、「$=1$」なら**集合分割問題**という。台数を決めるなら $\sum_rx_r=m$ を足す。
 
 例：$Q=10$、需要が A=6、B=5、C=4、D=3。費用は説明用の数値。
 

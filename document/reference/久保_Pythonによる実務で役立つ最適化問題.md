@@ -49,3 +49,6 @@ opt100 の目次の順。書籍の章番号とは一致しないことがある�
 | [配送計画問題](https://scmopt.github.io/opt100/61vrp.html) | 学習中 | 知識は [配送計画](../knowledge/problem_cases/vehicle_routing.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md)。案件はまだない |
 | [Euler閉路問題](https://scmopt.github.io/opt100/64euler.html) | 学習済み | 知識は [枝巡回](../knowledge/problem_cases/arc_routing.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#euler閉路問題)、案件は `work/2026-12-29_04`（道路点検。中国郵便配達人と田舎の郵便配達人）、`_05`（ごみ収集。容量制約付き枝巡回）、`_06`（直送便の帰り荷。空輸送最小化） |
 | [パッキング問題](https://scmopt.github.io/opt100/68packing.html) | 学習中 | 知識は [パッキング](../knowledge/problem_cases/packing.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md)。案件はまだない |
+| [集合被覆問題](https://scmopt.github.io/opt100/74scp.html) | 学習済み | 知識は [集合被覆](../knowledge/problem_cases/set_covering.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#集合被覆問題)。説明だけで、案件は作らない |
+| [数分割問題](https://scmopt.github.io/opt100/76npp.html) | 学習済み | 知識は [数分割](../knowledge/problem_cases/number_partitioning.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#数分割問題)。説明だけで、案件は作らない |
+| [ナップサック問題](https://scmopt.github.io/opt100/77mkp.html) | 学習済み | 知識は [ナップサック](../knowledge/problem_cases/knapsack.md) と [第3巻の早見表](../knowledge/problem_cases_vol3_routing.md#ナップサック問題)。説明だけで、案件は作らない |
