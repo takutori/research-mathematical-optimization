@@ -1,0 +1,6 @@
+{
+  "stock_mm": 10000,
+  "kerf_mm": 5,
+  "max_pieces": 6,
+  "available_bars": 80
+}

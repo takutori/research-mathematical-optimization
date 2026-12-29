@@ -1,0 +1,12 @@
+{
+  "bed_cm": [237, 618, 230],
+  "gap_cm": 0,
+  "boxes": [
+    {"name": "A", "size_cm": [130, 160, 120], "turn": true},
+    {"name": "B", "size_cm": [110, 150, 100], "turn": true},
+    {"name": "C", "size_cm": [120, 140, 110], "turn": true},
+    {"name": "D", "size_cm": [100, 130, 130], "turn": true},
+    {"name": "E", "size_cm": [90, 150, 90], "turn": true},
+    {"name": "F", "size_cm": [80, 120, 140], "turn": true}
+  ]
+}
